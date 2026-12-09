@@ -8,8 +8,8 @@ Anchored Intelligence: one source, three outputs.
 Source: one JSON file per issue (_build/issues/IssueNN.json); the fields are described in _build/ISSUE-FORMAT.md.
 Outputs:
   IssueNN.html                         the web issue at mindanchors.com/Newsletters/IssueNN.html
-  _build/out/IssueNN-email.html        the email (600px, inline styles; works in Gmail, Outlook, Apple Mail)
-  _build/out/IssueNN-email.txt         the plain-text part of the email
+  email/IssueNN.html, email/IssueNN.txt  the email body (600px, inline styles) and its plain-text part, also copied to _build/out;
+                                       the form script's sendIssue(NN) fetches these and sends them to every subscriber
   _build/out/IssueNN-linkedin.html     open in a browser, select all, paste into the LinkedIn newsletter editor
 Publishing also adds the issue to the Newsletter library and to the site's page list
 (mindanchor-jai.github.io/_build/outside/newsletters.json); run build_outside.py afterwards.
@@ -18,7 +18,6 @@ Any section left out of the JSON is left out of the issue (NL-05: never keep fil
 import html, json, os, re, sys, datetime, urllib.parse as U
 
 SITE = 'https://mindanchors.com'
-ADDRESS = '78/17, Aminabad Road, New Ganesh Ganj, Lucknow, Uttar Pradesh 226018, India'
 EMAIL = 'mind.anchor@zohomail.in'
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -252,7 +251,7 @@ def email(I):
 <tr><td style="padding:22px 10px 0;text-align:center;font:12px/1.7 {SANS};color:{MUTE}">
   You receive Anchored Intelligence because you subscribed at mindanchors.com.<br>
   <a href="mailto:{EMAIL}?subject=Unsubscribe" style="color:{MUTE}">Unsubscribe</a> &nbsp;·&nbsp; <a href="{SITE}/privacy/" style="color:{MUTE}">Privacy notice</a> &nbsp;·&nbsp; <a href="{SITE}/Newsletters/" style="color:{MUTE}">Every issue</a><br>
-  Mind Anchor · {ADDRESS}<br>Patterns, not therapy or diagnosis.
+  Mind Anchor · Lucknow, India<br>Patterns, not therapy or diagnosis.
 </td></tr>
 </table></td></tr></table>
 </body></html>
@@ -282,7 +281,7 @@ def email_text(I):
     L += ['—' * 30, 'CONTINUE YOUR JOURNEY', plain(J['text']), f'{J["button"]}: {absu(J["url"])}', '']
     L += [f'From Episode {ep["n"]}:'] + [f'- {l}: {absu(u)}' for l, u in from_episode(I)] + ['', plain(I['signoff']), 'Mind Anchor · Jai', '']
     if I.get('sources'): L += ['SOURCES'] + [f'{s["section"]}. {plain(s["text"])}' for s in I['sources']] + ['']
-    L += [f'Unsubscribe: reply with "Unsubscribe" or write to {EMAIL}', f'Mind Anchor · {ADDRESS}']
+    L += [f'Unsubscribe: reply with "Unsubscribe" or write to {EMAIL}', 'Mind Anchor · Lucknow, India']
     return '\n'.join(L)
 
 
@@ -335,7 +334,11 @@ def main():
     out = os.path.join(HERE, 'out')
     os.makedirs(out, exist_ok=True)
     open(os.path.join(REPO, f'Issue{n:02d}.html'), 'w').write(web(I))
-    open(os.path.join(out, f'Issue{n:02d}-email.html'), 'w').write(email(I))
+    os.makedirs(os.path.join(REPO, 'email'), exist_ok=True)
+    em = email(I).replace('<meta name="color-scheme" content="light">', '<meta name="color-scheme" content="light"><meta name="robots" content="noindex">')
+    open(os.path.join(REPO, 'email', f'Issue{n:02d}.html'), 'w').write(em)
+    open(os.path.join(REPO, 'email', f'Issue{n:02d}.txt'), 'w').write(email_text(I))
+    open(os.path.join(out, f'Issue{n:02d}-email.html'), 'w').write(em)
     open(os.path.join(out, f'Issue{n:02d}-email.txt'), 'w').write(email_text(I))
     open(os.path.join(out, f'Issue{n:02d}-linkedin.html'), 'w').write(linkedin(I))
     # the site's page list (titles and descriptions) and the library
