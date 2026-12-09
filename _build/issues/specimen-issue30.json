@@ -1,0 +1,61 @@
+{
+  "_note": "Specimen: Issue 30's text poured into the new template, to show the design. Not published.",
+  "n": 30,
+  "date": "2026-12-07",
+  "topic": {"code": "T07", "name": "The Occupant–Relationship Distinction", "accent": "#3F7F86", "mark": ""},
+  "episode": {"n": 2, "title": "Changing Who Holds Power Does Not Eliminate the Hierarchy",
+              "article": "/Articles/Occupant-Relationship Distinction/07(02).html",
+              "workbook": "/Forms/ORDWB/WB W2.html", "selfcheck": "/#selfcheck", "podcast": "https://open.spotify.com/show/4EY61ZqClzejM2TSEPNyN9"},
+  "title": "When Power Changes Hands",
+  "subtitle": "A new person at the gate is not always a new gate.",
+  "cover": {"src": "/assets/home/img-newsletter.jpg", "alt": "An open notebook on a writing desk in warm light."},
+  "opening": {
+    "heading": "When power changes hands",
+    "moment": "A new manager arrives, and everyone hopes things will change. Six months later, the meetings feel exactly the same.",
+    "body": "When people who were once excluded gain authority, something important has changed. Those who previously held control no longer occupy the same position, and those who were denied influence may now have the power to decide. But a change in who holds authority does not necessarily tell us how that authority will be exercised.\n\nThe same relationship can survive a change of occupants. One group may replace another at the gate, while access still depends on the permission of whoever holds the keys. Or the change may alter the relationship itself, so that participation no longer depends on belonging to a favoured group.\n\nThis issue follows one question through a workbook, a teaching case and a life: once the keys have moved, what does the position now require of others?"
+  },
+  "lens": {
+    "heading": "The gate and the hand on the lock",
+    "one_line": "The distinction is between who occupies a position of authority and what that position does to others.",
+    "body": "Imagine the same building, with the same entrance. A new gatekeeper takes control. In one outcome, the new gatekeeper opens access fairly: the person has changed, and the relationship has changed too. In the other, the new gatekeeper imposes the old restriction on the group that once benefited from it. The identities have changed places, but there is still a gatekeeper, and access still depends on someone else's approval.\n\nBoth outcomes begin with the same visible event. Only one changes the relationship.",
+    "where": ["A new manager or head of team takes charge", "A committee is replaced after a dispute", "A family decision passes from one person to another"],
+    "steps": [
+      {"t": "Name the visible change", "d": "Who held the authority before, and who holds it now?"},
+      {"t": "Ask who still decides who gets in", "d": "Is there still one person or group whose approval others need?"},
+      {"t": "Check whose access depends on whom", "d": "Does one group's access still depend on another group's permission?"},
+      {"t": "Look at the terms", "d": "Are the terms still set by whoever holds the gate, or agreed with the people affected?"},
+      {"t": "Finish one sentence", "d": "What I can see more clearly now is…"}
+    ],
+    "pitfall": "Two mistakes are easy here. Focus only on the new occupant, and a change of leadership looks like the end of the hierarchy. Focus only on what stayed the same, and a real change gets dismissed. Both observations deserve room; uncertainty is not a failed answer.",
+    "question": "Where have you seen the same arrangement survive a change of leadership, just facing a different direction?"
+  },
+  "diagnosis": {
+    "heading": "The gate can change hands without changing the hierarchy",
+    "case": {"name": "One entrance, one gatekeeper", "kind": "Teaching example", "when": ""},
+    "parts": [
+      {"label": "What happened", "body": "For years, a gatekeeper has let one group enter freely while placing extra restrictions on another. Eventually, the excluded group takes control of the entrance. The transfer is clear."},
+      {"label": "The usual explanation", "body": "The problem was the old gatekeeper. Now that someone else holds the keys, the unfairness has been dealt with."},
+      {"label": "The pattern underneath", "body": "What happens next is not decided by who holds the keys. The new gatekeeper might open access fairly, and the relationship changes. Or the old restriction is turned on the other group, and the arrangement stays recognisable: **a new occupant of a position is not necessarily a new relationship of power.**"},
+      {"label": "What it does not explain", "body": "This is a conceptual distinction, not a verdict on any movement, policy, institution or group. A transfer of power can matter and can be part of a larger correction.", "limit": true},
+      {"label": "What you can take from it", "body": "When leadership changes, ask two questions, not one: who holds the position now, and what does the position now require of others?"}
+    ]
+  },
+  "ashes": {
+    "heading": "The door was opened without creating another gatekeeper",
+    "person": "Sree Narayana Guru",
+    "context": "Aruvippuram, 1888",
+    "series_no": 33,
+    "body": "The right to consecrate a temple idol had been restricted by caste. When Sree Narayana Guru consecrated a Shiva idol himself at Aruvippuram in 1888, he challenged an arrangement in which religious authority was controlled by one group.\n\nThe deeper significance lies in what followed. He did not simply claim for his community the position another community had held. The temples he established were open to everyone.\n\nRemoving a gatekeeper does not necessarily remove the gatekeeping. New authority can reproduce the restriction under a different occupant, or it can change the conditions under which people take part. That is the difference between reversing a hierarchy and questioning why it should exist at all.\n\nOne story has limits. The opening of temples did not end caste-based exclusion, and one reformer's action does not describe every institution that followed. But it shows, clearly, a different response to inherited inequality.",
+    "asks": "The right to open a door can be used to change who stands outside, or to question why anyone should be kept outside at all."
+  },
+  "journey": {
+    "label": "Reflect on your own",
+    "text": "Choose one arrangement where authority changed hands, and look at whether the relationship behind the handover changed too. This week's Workbook takes about five minutes.",
+    "button": "Open the Workbook",
+    "url": "/Forms/ORDWB/WB W2.html"
+  },
+  "signoff": "The question is not only who holds power now. It is also what that position now requires of others.",
+  "sources": [
+    {"section": "Ashes to Arrival", "text": "[Specimen] Each fact is listed here with its source, numbered by section."}
+  ]
+}

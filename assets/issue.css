@@ -1,0 +1,115 @@
+/* Anchored Intelligence: one issue on the web. Brand colours and fonts from /assets/ma.css; --accent is the Topic's colour. */
+body.ai{margin:0;background:#F5EFE0;color:#1B2140;font:18px/1.72 Figtree,system-ui,sans-serif;--accent:#B98A1E;--navy:#0B1238;--gold:#E2B84E;--deep:#B98A1E;--ivory:#F5EFE0;--paper:#FBF7EE;--line:#E3D9C2;--mute:#5A5F73}
+.ai *{box-sizing:border-box;min-width:0}
+.ai h1,.ai h2,.ai h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.14;margin:0;text-wrap:balance;color:var(--navy)}
+.ai p{margin:0 0 1em}
+.ai a{color:var(--navy);text-decoration-color:var(--gold);text-underline-offset:3px}
+.ai .k{font:700 12px/1.3 Figtree,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--deep)}
+.ai .col{max-width:720px;margin:0 auto;padding:0 max(5vw,18px)}
+
+/* masthead */
+.ai .mast{background:var(--navy);color:var(--ivory);text-align:center;padding:clamp(40px,6vw,72px) 18px clamp(30px,4vw,48px);position:relative;overflow:hidden}
+.ai .mast::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 50% 0%,color-mix(in srgb,var(--accent) 35%,transparent),transparent 70%);opacity:.55}
+.ai .mast>*{position:relative}
+.ai .mark{width:64px;height:64px;margin:0 auto 18px;border:1px solid rgba(226,184,78,.55);border-radius:50%;display:grid;place-items:center;background:rgba(11,18,56,.6)}
+.ai .mark img{width:42px;height:42px;object-fit:contain}
+.ai .brand{font:600 13px Cinzel,serif;letter-spacing:.32em;color:var(--gold)}
+.ai .nameplate{font-family:"Young Serif",Georgia,serif;font-size:clamp(40px,6.4vw,74px);line-height:1.02;margin:14px 0 12px;color:var(--ivory)}
+.ai .nameplate em{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:500;color:var(--gold)}
+.ai .strap{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:21px;color:rgba(245,239,224,.82);margin:0}
+.ai .dateline{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 22px;margin-top:24px;padding-top:18px;border-top:1px solid rgba(226,184,78,.3);font:600 12px Figtree,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:rgba(245,239,224,.75)}
+.ai .dateline b{color:var(--gold);font-weight:700}
+
+/* cover and title */
+.ai .cover{max-width:1040px;margin:0 auto;padding:0 max(3vw,0px)}
+.ai .cover img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-bottom:4px solid var(--accent)}
+.ai .titleblock{text-align:center;padding:clamp(34px,5vw,56px) 0 10px}
+.ai .titleblock h1{font-size:clamp(34px,5vw,54px)}
+.ai .titleblock .sub{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:clamp(21px,2.4vw,26px);color:var(--mute);margin:14px 0 0}
+
+/* contents */
+.ai .toc{margin:34px 0 10px;border-top:1px solid var(--navy);border-bottom:1px solid var(--line)}
+.ai .toc a{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line);text-decoration:none;color:inherit}
+.ai .toc a:first-of-type{border-top:0}
+.ai .toc .no{font:600 15px Cinzel,serif;color:var(--accent);padding-top:3px}
+.ai .toc b{display:block;font:700 12px Figtree,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--deep)}
+.ai .toc span{font-family:"Young Serif",Georgia,serif;font-size:19px;color:var(--navy);line-height:1.25}
+.ai .toc a:hover span{text-decoration:underline;text-decoration-color:var(--gold)}
+
+/* sections */
+.ai section.s{padding:clamp(48px,7vw,84px) 0 10px}
+.ai .shead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;align-items:end;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.ai .shead .num{grid-row:1/3;font:500 clamp(48px,7vw,72px)/.82 Cinzel,serif;color:var(--accent);opacity:.9}
+.ai .shead h2{font-size:clamp(28px,3.6vw,38px)}
+.ai .body p{hyphens:auto}
+.ai .body ul{padding-left:1.1em;margin:0 0 1em}
+.ai .body h3{font-size:22px;margin:1.6em 0 .6em}
+.ai blockquote{margin:1.6em 0;padding:0 0 0 22px;border-left:3px solid var(--gold);font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:25px;line-height:1.4;color:var(--navy)}
+
+/* I · Opening Signal */
+.ai .moment{background:var(--navy);color:var(--ivory);padding:28px 30px 26px;margin:0 0 30px;position:relative}
+.ai .moment small{display:block;font:700 11px Figtree,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.ai .moment p{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:clamp(23px,2.8vw,28px);line-height:1.35;margin:0}
+.ai .opening .body>p:first-child::first-letter{float:left;font:400 64px/.86 "Young Serif",Georgia,serif;color:var(--accent);padding:6px 10px 0 0}
+
+/* II · Implementation Lens */
+.ai .lensline{border:1px solid var(--navy);border-top:4px solid var(--accent);background:#fff;padding:22px 26px;margin:0 0 30px}
+.ai .lensline small,.ai .sub-k{display:block;font:700 11px Figtree,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--deep);margin-bottom:8px}
+.ai .lensline p{font-family:"Young Serif",Georgia,serif;font-size:22px;line-height:1.35;color:var(--navy);margin:0}
+.ai .where{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px;padding:0;list-style:none}
+.ai .where li{background:var(--paper);border:1px solid var(--line);padding:6px 12px;font-size:15px}
+.ai .steps{list-style:none;margin:0 0 30px;padding:0;counter-reset:st}
+.ai .steps li{counter-increment:st;display:grid;grid-template-columns:42px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.ai .steps li::before{content:counter(st);width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font:700 15px Figtree,sans-serif}
+.ai .steps b{display:block;color:var(--navy)}
+.ai .steps span{color:var(--mute);font-size:16px}
+.ai .pitfall{border-left:3px solid #A4472F;background:#fff;padding:16px 22px;margin:0 0 26px;font-size:16px}
+.ai .pitfall small{display:block;font:700 11px Figtree,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#A4472F;margin-bottom:6px}
+.ai .carry{background:var(--gold);color:var(--navy);padding:24px 28px;margin:0 0 10px}
+.ai .carry small{display:block;font:700 11px Figtree,sans-serif;letter-spacing:.2em;text-transform:uppercase;margin-bottom:8px;opacity:.8}
+.ai .carry p{font-family:"Young Serif",Georgia,serif;font-size:22px;line-height:1.35;margin:0}
+
+/* III · Field Diagnosis */
+.ai .casefile{display:flex;flex-wrap:wrap;gap:6px 26px;background:var(--navy);color:var(--ivory);padding:16px 22px;margin:0 0 26px;font-size:15px}
+.ai .casefile span{color:rgba(245,239,224,.7)}
+.ai .casefile b{color:var(--gold);font-weight:600}
+.ai .part{display:grid;grid-template-columns:170px minmax(0,1fr);gap:22px;padding:18px 0;border-top:1px solid var(--line)}
+.ai .part>small{font:700 11px/1.5 Figtree,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);padding-top:5px}
+.ai .part.limit{background:var(--paper);padding:18px;border:1px dashed var(--line);margin:6px 0}
+.ai .part.limit>small{color:var(--mute)}
+.ai .part p:last-child{margin-bottom:0}
+
+/* IV · Ashes to Arrival */
+.ai .person{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 18px;margin:0 0 24px}
+.ai .person b{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:26px;color:var(--navy)}
+.ai .person span{font-size:14px;color:var(--mute)}
+.ai .asks{text-align:center;padding:30px 10px 6px;margin-top:22px;border-top:1px solid var(--line)}
+.ai .asks small{display:block;font:700 11px Figtree,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--deep);margin-bottom:10px}
+.ai .asks p{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,30px);line-height:1.35;color:var(--navy);margin:0}
+
+/* V · Continue Your Journey */
+.ai .journey{background:var(--navy);color:var(--ivory);margin-top:clamp(56px,8vw,90px);padding:clamp(44px,6vw,70px) 0}
+.ai .journey .shead{border-color:rgba(226,184,78,.3)}
+.ai .journey .shead h2{color:var(--ivory)}
+.ai .journey .k{color:var(--gold)}
+.ai .next{border:1px solid rgba(226,184,78,.45);padding:24px 26px;margin-bottom:26px}
+.ai .next small{display:block;font:700 11px Figtree,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.ai .next p{margin:0 0 18px;color:rgba(245,239,224,.9)}
+.ai .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;background:var(--gold);color:var(--navy);font:700 15px Figtree,sans-serif;text-decoration:none}
+.ai .fromep small{display:block;font:700 11px Figtree,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:rgba(245,239,224,.6);margin-bottom:10px}
+.ai .fromep div{display:flex;flex-wrap:wrap;gap:8px}
+.ai .fromep a{color:var(--ivory);text-decoration:none;border:1px solid rgba(245,239,224,.25);padding:7px 13px;font-size:14px;font-weight:600}
+.ai .fromep a:hover{border-color:var(--gold);color:var(--gold)}
+
+/* close */
+.ai .close{padding:clamp(44px,6vw,64px) 0 clamp(56px,7vw,80px)}
+.ai .signoff{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:25px;line-height:1.4;color:var(--navy);text-align:center;margin:0 0 8px}
+.ai .sig{text-align:center;font:600 14px Figtree,sans-serif;color:var(--mute);margin-bottom:40px}
+.ai .sig b{font:600 13px Cinzel,serif;letter-spacing:.24em;color:var(--deep)}
+.ai .sources{font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:18px}
+.ai .sources ol{padding-left:1.3em;margin:8px 0 0}
+.ai .sources li{margin-bottom:6px}
+.ai .sources em{font-style:normal;font-weight:600;color:var(--navy)}
+.ai .aside{font-size:14px;color:var(--mute);margin-top:22px}
+@media(max-width:640px){.ai .part{grid-template-columns:1fr;gap:6px}.ai .shead .num{font-size:44px}}
+@media print{.ai .mast::before{display:none}.ai .journey{background:#fff;color:#000}}
