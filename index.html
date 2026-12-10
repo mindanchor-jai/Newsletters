@@ -83,7 +83,8 @@ p{margin:0 0 .8em}
 <script>
 (function(){
   var f=document.getElementById('nl'),m=document.getElementById('nl-msg'),RE=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-  if(/[?&]subscribed=1/.test(location.search)){m.textContent='You are subscribed. Thank you.'}
+  if(/[?&]subscribed=1/.test(location.search)){m.textContent='Thank you. Check your inbox and click Confirm in the email from Mind Anchor.'}
+  f.addEventListener('focusin',function(){if(window.MA_subscribe_prepare)MA_subscribe_prepare().catch(function(){})},{once:true});
   f.addEventListener('submit',function(e){e.preventDefault();
     var em=document.getElementById('nl-email').value.trim();
     if(!RE.test(em)){m.textContent='Please enter a valid email address.';return}
