@@ -59,7 +59,7 @@ p{margin:0 0 .8em}
     <p>Mind Anchor's weekly newsletter, where the week's Episode goes deeper and becomes practical. Each issue follows the same order:</p>
     <ol class="sects"><li><span><b>Opening Signal</b> · the moment, and why it matters this week</span></li><li><span><b>Implementation Lens</b> · how to use what the Episode shows</span></li><li><span><b>Field Diagnosis</b> · the pattern in a real decision or event</span></li><li><span><b>Ashes to Arrival</b> · the week's real life, told in full</span></li><li><span><b>Continue Your Journey</b> · one next step</span></li></ol>
   </div>
-  <form class="sub" id="nl" novalidate>
+  <form class="sub" id="nl" novalidate><div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
     <span class="eyebrow" style="color:var(--gold)">Free · one email a week</span>
     <h2>Receive it by email</h2>
     <p>Unsubscribe from any issue. Your address is used only to send the newsletter.</p>
@@ -79,17 +79,19 @@ p{margin:0 0 .8em}
 </main>
 <div id="ma-footer"></div>
 <script src="/assets/ma.js"></script>
+<script src="/assets/ma-subscribe.js"></script>
 <script>
 (function(){
-  var ENDPOINT="https://script.google.com/macros/s/AKfycbzbGem3J5BbxzbPm-cLs2S9vge5LxAuFVyuUSPBI-sACwjfBnxMHgV3F0ocl2udeWdpyA/exec"; // same Apps Script as the Enquiry page
   var f=document.getElementById('nl'),m=document.getElementById('nl-msg'),RE=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  if(/[?&]subscribed=1/.test(location.search)){m.textContent='You are subscribed. Thank you.'}
   f.addEventListener('submit',function(e){e.preventDefault();
     var em=document.getElementById('nl-email').value.trim();
     if(!RE.test(em)){m.textContent='Please enter a valid email address.';return}
     if(!document.getElementById('nl-ok').checked){m.textContent='Please tick the box to subscribe.';return}
     var b=f.querySelector('button');b.disabled=true;b.textContent='Subscribing…';
-    fetch(ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({type:'Newsletter',name:document.getElementById('nl-name').value.trim(),email:em,consent_read:'Yes',sent_at:new Date().toISOString(),page:'Newsletters v2'})})
-    .then(function(){m.textContent='Subscribed. The next issue arrives on Monday.';b.textContent='Subscribed'},function(){m.textContent='It could not be sent. Please try again.';b.disabled=false;b.textContent='Subscribe'});
+    var done=function(){m.textContent='Almost done: check your inbox and click Confirm in the email from Mind Anchor. The next issue arrives on Monday.';b.textContent='Check your inbox'};
+    if(f.querySelector('[name=website]').value){done();return}
+    MA_subscribe(em,document.getElementById('nl-name').value.trim()).then(done,function(){m.textContent='It could not be sent. Please try again.';b.disabled=false;b.textContent='Subscribe'});
   });
 })();
 </script>
