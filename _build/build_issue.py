@@ -32,7 +32,7 @@ def inline(t, link_style=''):
     t = e(t)
     t = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', t)
     t = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', r'<em>\1</em>', t)
-    t = re.sub(r'\[([^\]]+)\]\(([^)]+)\)', lambda m: f'<a href="{e(absu(html.unescape(m.group(2))))}"{link_style}>{m.group(1)}</a>', t)
+    t = re.sub(r'\[([^\]]+)\]\(((?:[^()\s]|\([^()\s]*\))+)\)', lambda m: f'<a href="{e(absu(html.unescape(m.group(2))))}"{link_style}>{m.group(1)}</a>', t)
     return t
 
 
@@ -57,7 +57,7 @@ def md(text, p='<p>', h3='<h3>', quote='<blockquote>', ul='<ul>', link_style='')
 def plain(text):
     t = re.sub(r'\*\*(.+?)\*\*', r'\1', text or '')
     t = re.sub(r'\*(.+?)\*', r'\1', t)
-    return re.sub(r'\[([^\]]+)\]\(([^)]+)\)', lambda m: f'{m.group(1)} ({absu(m.group(2))})', t)
+    return re.sub(r'\[([^\]]+)\]\(((?:[^()\s]|\([^()\s]*\))+)\)', lambda m: f'{m.group(1)} ({absu(m.group(2))})', t)
 
 
 def date_str(d):
